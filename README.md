@@ -15,6 +15,13 @@ I am not the designer of the cases, I just manage this repo.
 
 Enjoy !
 
+## Assembly
+
+The case is printed in two parts (top and bottom) which are held together
+without any screw: the maintainer uses blue tack (adhesive putty) or an
+equivalent to bind them. No tool is needed to open the case, and nothing is
+wasted searching for screws/nuts/bolts (as explained in issue #3).
+
 ----------
 
 ## ChangeLog
